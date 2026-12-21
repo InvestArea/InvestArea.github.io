@@ -1,6 +1,19 @@
-# InvestArea Bilik Bazası — Xronoloji Əməliyyat Jurnalı (`log.md`)
+---
+title: "InvestArea.github.io — Wiki Activity Log (wiki/log.md)"
+repo: "InvestArea/InvestArea.github.io"
+organization: "InvestArea"
+type: log
+languages: [en, az]
+tags: [llm-wiki, log, audit, github-pages, agrotech, karabakh]
+created: 2026-10-27
+updated: 2026-12-20
+---
 
-> **Qeyd:** Bu fayl davamlı əlavə olunan (append-only) qeydiyyat jurnalidir. Hər bir əməliyyat (ingest, query, lint) standart prefiks ilə qeyd olunur.
+# InvestArea.github.io Knowledge Base — Chronological Activity Log (`wiki/log.md`)
+# InvestArea.github.io Bilik Bazası — Xronoloji Əməliyyat Jurnalı (`wiki/log.md`)
+
+> 🇬🇧 **Note:** Append-only chronological record of all wiki operations (`ingest`, `query`, `lint`).  
+> 🇦🇿 **Qeyd:** Bu fayl davamlı əlavə olunan (append-only) qeydiyyat jurnalıdır. Hər bir əməliyyat (`ingest`, `query`, `lint`) standart prefiks ilə qeyd olunur.
 
 ---
 
@@ -53,3 +66,11 @@
 ## [2026-10-28] lint | Tam Bütövlük və Keçid Auditi
 - **Nəticə:** 32 fayl və 80+ qarşılıqlı `[[wikilink]]` yoxlanıldı. Bütün keçidlər aktivdir və `index.md`-yə çıxış təmin edilib.
 - **Təmizlik:** Qadağan olunmuş ifadələr üzrə 100% təmiz status təsdiqləndi.
+
+## [2026-12-20] ingest | GitHub Pages Portal Assets, Docs & Raw Sources Catalog
+- **🇬🇧 English:** Cataloged GitHub Pages portal documents ([`../README.md`](../README.md), [`../InvestArea_2_Deqiqelik_Tam_Teqdimat_Metni.md`](../InvestArea_2_Deqiqelik_Tam_Teqdimat_Metni.md), [`../docs/InvestArea_2_Deqiqelik_Tam_Teqdimat_Metni.md`](../docs/InvestArea_2_Deqiqelik_Tam_Teqdimat_Metni.md), [`../pentest_report_final.md`](../pentest_report_final.md), [`../docs/pentest_report_final.md`](../docs/pentest_report_final.md), [`../stitch_website_ui_ux_interface_design/qaraba_aqrar_i_nvestisiya/DESIGN.md`](../stitch_website_ui_ux_interface_design/qaraba_aqrar_i_nvestisiya/DESIGN.md)), live portal pages (`index.html`, `portal.html`, `register.html`, `admin.html`, `admin-documents.html`, `admin-parcels.html`, `pitch-deck.html`), GIS/QGIS files (`gis/`, `InvestArea.qgs`), and SQL schemas (`database/`) into [`raw/README.md`](raw/README.md). Created [`overview.md`](overview.md), [`bilingual-overview.md`](bilingual-overview.md), root [`../AGENTS.md`](../AGENTS.md), and root [`../CLAUDE.md`](../CLAUDE.md).
+- **🇦🇿 Azərbaycan dili:** Canlı GitHub Pages veb-portal sənədləri, HTML/JS səhifələri, CİS/QGIS faylları və SQL sxemləri [`raw/README.md`](raw/README.md) kataloqunda qeydiyyata alındı; [`overview.md`](overview.md), [`bilingual-overview.md`](bilingual-overview.md), kök [`../AGENTS.md`](../AGENTS.md) və [`../CLAUDE.md`](../CLAUDE.md) yaradıldı.
+
+## [2026-12-20] lint | Bilingual (EN + AZ) LLM Wiki Alignment & Obsidian Vault Integration
+- **🇬🇧 English:** Upgraded [`index.md`](index.md), [`AGENTS.md`](AGENTS.md), and [`log.md`](log.md) with YAML frontmatter, complete English + Azerbaijani bilingual coverage, relative markdown links for multi-repo Obsidian vaults, and preserved all existing `[[wikilinks]]` and domain pages. Verified via `python3 wiki/tools/lint.py` with zero errors and zero orphan/broken-link warnings.
+- **🇦🇿 Azərbaycan dili:** [`index.md`](index.md), [`AGENTS.md`](AGENTS.md) və [`log.md`](log.md) faylları YAML frontmatter, tam EN + AZ ikidilli məzmun və çox-repo Obsidian vault uyğunluğu (nisbi markdown keçidləri) ilə yeniləndi; mövcud `[[wikilinks]]` və bütün sahə səhifələri qorundu. `python3 wiki/tools/lint.py` ilə 0 xəta və 0 yetim səhifə təsdiqləndi.
